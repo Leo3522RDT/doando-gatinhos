@@ -1,0 +1,90 @@
+{
+  "updatedAt": "2026-12-04T07:50:00-03:00",
+  "location": "Catanduva - SP",
+  "whatsapp": "17988099796",
+  "cats": [
+    {
+      "id": "macho-1",
+      "name": "Macho 1",
+      "fullName": "Gatinho Macho #1",
+      "status": "doando",
+      "category": "filhote",
+      "gender": "Macho",
+      "genderKey": "macho",
+      "dir": "gato-1",
+      "image": "./foto/gato-1/IMG-20261202-WA0011.jpg",
+      "fallback": "https://placehold.co/600x750/FDF3EF/D96B43?text=Macho+1",
+      "notes": ""
+    },
+    {
+      "id": "macho-2",
+      "name": "Macho 2",
+      "fullName": "Gatinho Macho #2",
+      "status": "doando",
+      "category": "filhote",
+      "gender": "Macho",
+      "genderKey": "macho",
+      "dir": "gato-2",
+      "image": "./foto/gato-2/IMG-20261202-WA0007.jpg",
+      "fallback": "https://placehold.co/600x750/FDF3EF/D96B43?text=Macho+2",
+      "notes": ""
+    },
+    {
+      "id": "macho-3",
+      "name": "Macho 3",
+      "fullName": "Gatinho Macho #3",
+      "status": "doando",
+      "category": "filhote",
+      "gender": "Macho",
+      "genderKey": "macho",
+      "dir": "gato-5",
+      "image": "./foto/gato-5/IMG-20261202-WA0009.jpg",
+      "fallback": "https://placehold.co/600x750/FDF3EF/D96B43?text=Macho+3",
+      "notes": ""
+    },
+    {
+      "id": "femea-1",
+      "name": "Fêmea 1",
+      "fullName": "Gatinha Fêmea #1",
+      "status": "doando",
+      "category": "filhote",
+      "gender": "Fêmea",
+      "genderKey": "femea",
+      "dir": "gato-3",
+      "image": "./foto/gato-3/IMG-20261202-WA0010.jpg",
+      "fallback": "https://placehold.co/600x750/F2F7F5/355E52?text=Femea+1",
+      "notes": ""
+    },
+    {
+      "id": "femea-2",
+      "name": "Fêmea 2",
+      "fullName": "Gatinha Fêmea #2",
+      "status": "doando",
+      "category": "filhote",
+      "gender": "Fêmea",
+      "genderKey": "femea",
+      "dir": "gato-4",
+      "image": "./foto/gato-4/IMG-20261202-WA0012.jpg",
+      "fallback": "https://placehold.co/600x750/F2F7F5/355E52?text=Femea+2",
+      "notes": ""
+    },
+    {
+      "id": "mamae",
+      "name": "Mamãe",
+      "fullName": "Mamãe Gata",
+      "status": "doando",
+      "category": "adulta",
+      "gender": "Fêmea",
+      "genderKey": "femea",
+      "dir": "gato-6",
+      "image": "./foto/gato-6/IMG-20261202-WA0008.jpg",
+      "fallback": "https://placehold.co/600x750/F3EFEA/355E52?text=Mamae+Gata",
+      "notes": "Adulta, dócil. Era de rua."
+    }
+  ],
+  "groupPhoto": {
+    "id": "ninhada",
+    "image": "./foto/gato-7/IMG-20261202-WA0024.jpeg",
+    "alt": "Mamãe e os 5 filhotes"
+  }
+}

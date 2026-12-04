@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gatinhos para Adoção em Catanduva - SP</title>
+  <meta name="description" content="5 filhotes já comendo sozinhos e 1 mamãe gata para adoção em Catanduva - SP." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            cream: {
+              50: '#FAF8F5',
+              100: '#F3EFEA',
+              200: '#E6DFD5',
+            },
+            terracotta: {
+              50: '#FDF3EF',
+              100: '#FCE3D9',
+              500: '#D96B43',
+              600: '#C05630',
+            },
+            sage: {
+              50: '#F2F7F5',
+              100: '#DFECE7',
+              600: '#355E52',
+            },
+            charcoal: '#222524',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #222524;
+      overflow-x: hidden;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: all 0.55s ease-out;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Carimbo / marcação de DOADO */
+    .stamp-doado {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      z-index: 10;
+      background: rgba(0, 0, 0, 0.28);
+    }
+    .stamp-doado::after {
+      content: "DOADO";
+      font-weight: 800;
+      font-size: clamp(1.4rem, 4.5vw, 2.1rem);
+      letter-spacing: 0.18em;
+      color: #fff;
+      background: #c53030;
+      padding: 0.45rem 1.1rem;
+      border-radius: 6px;
+      border: 3px solid #fff;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.35);
+      transform: rotate(-18deg);
+      text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+      opacity: 0.95;
+    }
+    .card-doado img {
+      filter: grayscale(0.55) brightness(0.92);
+    }
+    .card-doado .status-badge {
+      background: #c53030 !important;
+      color: #fff !important;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-terracotta-100 selection:text-terracotta-600">
+
+  <!-- Cabeçalho Simples -->
+  <header class="sticky top-0 z-30 bg-cream-50/95 backdrop-blur-md border-b border-cream-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2 font-bold text-lg text-charcoal">
+        <span class="w-8 h-8 rounded-xl bg-terracotta-500 text-white flex items-center justify-center">
+          <i data-lucide="cat" class="w-5 h-5"></i>
+        </span>
+        <span>Gatinhos <span class="text-terracotta-500">Catanduva</span></span>
+      </a>
+
+      <nav class="hidden sm:flex items-center gap-6 text-sm font-medium text-charcoal/80">
+        <a href="#gatinhos" class="hover:text-terracotta-500 transition-colors">Os Gatinhos</a>
+        <a href="#sobre" class="hover:text-terracotta-500 transition-colors">Sobre Eles</a>
+        <a
+          href="https://wa.me/5517988099796?text=Ol%C3%A1%2C%20vi%20o%20an%C3%BAncio%20de%20doa%C3%A7%C3%A3o%20de%20gatinhos%20e%20fiquei%20interessado."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-4 py-2 rounded-xl bg-terracotta-500 text-white font-semibold hover:bg-terracotta-600 transition-colors"
+        >
+          Entrar em Contato
+        </a>
+      </nav>
+
+      <a
+        href="https://wa.me/5517988099796?text=Ol%C3%A1%2C%20vi%20o%20an%C3%BAncio%20de%20doa%C3%A7%C3%A3o%20de%20gatinhos%20e%20fiquei%20interessado."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="sm:hidden px-3.5 py-2 rounded-xl bg-terracotta-500 text-white text-xs font-semibold"
+      >
+        Contato
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Casual e Direto -->
+  <section class="py-10 sm:py-16 px-4 sm:px-6 max-w-5xl mx-auto">
+    <div class="grid md:grid-cols-12 gap-8 items-center">
+      <div class="md:col-span-7 space-y-5 text-center md:text-left">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cream-100 border border-cream-200 text-xs font-semibold text-charcoal/80">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-terracotta-500"></i>
+          Catanduva - SP
+        </span>
+
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal leading-tight tracking-tight">
+          6 gatinhos procurando um <span class="text-terracotta-500">novo lar</span>
+        </h1>
+
+        <p class="text-base text-charcoal/75 leading-relaxed">
+          Acolhemos temporariamente em casa uma gatinha de rua que estava grávida para ela ter os filhotes em segurança. Agora os <strong>5 filhotes já cresceram, comem sozinhos</strong> e estão prontos para adoção — junto com a <strong>mamãe</strong>, que também é super dócil.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center md:justify-start gap-3 pt-1">
+          <a href="#gatinhos" class="px-6 py-3 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-semibold text-sm transition-colors">
+            Ver os 6 gatinhos
+          </a>
+          <a
+            href="https://wa.me/5517988099796?text=Ol%C3%A1%2C%20vi%20o%20an%C3%BAncio%20de%20doa%C3%A7%C3%A3o%20de%20gatinhos%20e%20fiquei%20interessado."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-6 py-3 rounded-xl bg-white hover:bg-cream-100 text-charcoal font-semibold text-sm border border-cream-200 transition-colors"
+          >
+            Contato
+          </a>
+        </div>
+      </div>
+
+      <div class="md:col-span-5">
+        <div class="rounded-2xl overflow-hidden bg-white border border-cream-200 shadow-sm cursor-pointer group" onclick="openLightbox(document.getElementById('hero-img').src, 'Mamãe Gata e os 5 Filhotes')">
+          <div class="aspect-[4/3] overflow-hidden bg-cream-100">
+            <img
+              id="hero-img"
+              data-dir="gato-6"
+              src="./foto/gato-6/IMG-20261202-WA0008.jpg"
+              alt="Mamãe gata com seus filhotes"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="p-3.5 flex items-center justify-between text-xs text-charcoal/70">
+            <span>Mamãe e os 5 filhotes em casa</span>
+            <span class="font-semibold text-terracotta-500">Ampliar</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lista dos 6 Gatinhos -->
+  <section id="gatinhos" class="py-12 sm:py-16 px-4 sm:px-6 max-w-5xl mx-auto border-t border-cream-200">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 reveal">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-bold text-charcoal">Quem está para adoção</h2>
+        <p class="text-sm text-charcoal/70 mt-1">5 filhotes (3 machos e 2 fêmeas) + 1 mamãe gata.</p>
+      </div>
+
+      <!-- Filtros simples -->
+      <div class="flex flex-wrap gap-2" id="filter-bar">
+        <button data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-charcoal text-white transition-colors">
+          Todos (6)
+        </button>
+        <button data-filter="filhote" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white text-charcoal border border-cream-200 hover:border-terracotta-500 transition-colors">
+          Filhotes (5)
+        </button>
+        <button data-filter="adulta" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white text-charcoal border border-cream-200 hover:border-terracotta-500 transition-colors">
+          Mamãe (1)
+        </button>
+        <button data-filter="macho" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white text-charcoal border border-cream-200 hover:border-terracotta-500 transition-colors">
+          Machos
+        </button>
+        <button data-filter="femea" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white text-charcoal border border-cream-200 hover:border-terracotta-500 transition-colors">
+          Fêmeas
+        </button>
+      </div>
+    </div>
+
+    <!-- Grid dos 6 Cards -->
+    <div id="cats-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Preenchido via JS -->
+    </div>
+  </section>
+
+  <!-- Informações Rápidas e Honestidade -->
+  <section id="sobre" class="py-12 sm:py-16 px-4 sm:px-6 max-w-5xl mx-auto border-t border-cream-200">
+    <div class="mb-8 reveal">
+      <h2 class="text-2xl sm:text-3xl font-bold text-charcoal">Informações importantes antes de adotar</h2>
+      <p class="text-sm text-charcoal/70 mt-1">Tudo explicado de forma transparente para você já saber como eles estão:</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 gap-5 reveal">
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-cream-200 space-y-3">
+        <div class="flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-lg bg-sage-100 text-sage-600 flex items-center justify-center">
+            <i data-lucide="cat" class="w-4 h-4"></i>
+          </span>
+          <h3 class="font-bold text-base text-charcoal">Sobre os 5 filhotes</h3>
+        </div>
+        <ul class="space-y-2 text-sm text-charcoal/80">
+          <li class="flex items-start gap-2">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+            <span>Já cresceram ao ponto de adoção e <strong>comem sozinhos</strong>.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <i data-lucide="info" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i>
+            <span><strong>Não são vacinados</strong> (o adotante precisará dar as vacinas).</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <i data-lucide="info" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i>
+            <span>Ainda são novinhos, então não são castrados.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-cream-200 space-y-3">
+        <div class="flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-lg bg-terracotta-100 text-terracotta-600 flex items-center justify-center">
+            <i data-lucide="heart" class="w-4 h-4"></i>
+          </span>
+          <h3 class="font-bold text-base text-charcoal">Sobre a mamãe gata</h3>
+        </div>
+        <ul class="space-y-2 text-sm text-charcoal/80">
+          <li class="flex items-start gap-2">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+            <span>Era de rua, estava grávida e acolhemos em casa para ter os bebês.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <i data-lucide="info" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i>
+            <span><strong>Não é castrada</strong>.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <i data-lucide="info" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i>
+            <span>Histórico de vacinação <strong>desconhecido</strong> (provavelmente não é vacinada).</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Foto extra da ninhada dormindo (sem texto) -->
+    <div class="mt-6 bg-white rounded-2xl p-3 border border-cream-200 reveal">
+      <img
+        id="ninhada-img"
+        data-dir="gato-7"
+        src="./foto/gato-7/IMG-20261202-WA0024.jpeg"
+        alt="Os 5 filhotes dormindo juntos"
+        onclick="openLightbox(this.src, 'Os 5 filhotes juntos')"
+        class="w-full max-h-96 object-cover rounded-xl cursor-pointer hover:opacity-95 transition-opacity"
+      />
+    </div>
+  </section>
+
+  <!-- Seção de Contato Apenas com Botão -->
+  <section id="contato" class="py-12 sm:py-16 px-4 sm:px-6 max-w-5xl mx-auto border-t border-cream-200 text-center reveal">
+    <a
+      href="https://wa.me/5517988099796?text=Ol%C3%A1%2C%20vi%20o%20an%C3%BAncio%20de%20doa%C3%A7%C3%A3o%20de%20gatinhos%20e%20fiquei%20interessado."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-semibold text-base transition-colors shadow-sm"
+    >
+      <i data-lucide="message-circle" class="w-5 h-5"></i>
+      Falar no WhatsApp
+    </a>
+  </section>
+
+  <!-- Rodapé Discreto -->
+  <footer class="py-8 px-4 border-t border-cream-200 text-center text-xs text-charcoal/60">
+    Catanduva - SP
+  </footer>
+
+  <!-- Modal Simples para Ver Foto Grande e Detalhes -->
+  <div id="cat-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/75 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl max-w-xl w-full overflow-hidden shadow-xl border border-cream-200">
+      <div class="flex items-center justify-between px-5 py-3.5 border-b border-cream-200">
+        <h3 id="modal-title" class="font-bold text-base text-charcoal">Gatinho</h3>
+        <button id="close-modal-btn" class="p-1.5 rounded-lg hover:bg-cream-100 text-charcoal" aria-label="Fechar">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="p-5 space-y-4">
+        <div class="rounded-xl overflow-hidden bg-cream-100 max-h-[55vh] flex items-center justify-center">
+          <img id="modal-img" src="" alt="" class="w-full h-full max-h-[55vh] object-contain" />
+        </div>
+        <p id="modal-desc" class="text-sm text-charcoal/80 leading-relaxed empty:hidden"></p>
+        <div class="flex justify-end gap-2 pt-1">
+          <button id="modal-adopt-btn" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-semibold text-sm transition-colors">
+            Contato
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ============================================================
+    // FONTE ÚNICA DE VERDADE: data/cats.json
+    // Para marcar como adotado: altere "status": "doando" → "doado"
+    // Salve o arquivo e recarregue a página (ou faça deploy).
+    // O carimbo "DOADO" aparece automaticamente na foto.
+    // ============================================================
+
+    let catsData = [];
+    let groupPhoto = null;
+    let siteMeta = { whatsapp: "17988099796", location: "Catanduva - SP" };
+
+    const catsGrid = document.getElementById('cats-grid');
+
+    // Mensagem padrão do WhatsApp
+    const WA_MESSAGE = 'Olá, vi o anúncio de doação de gatinhos e fiquei interessado.';
+
+    function getWhatsAppUrl(phone) {
+      const cleanPhone = String(phone || '17988099796').replace(/\D/g, '');
+      const fullPhone = cleanPhone.startsWith('55') ? cleanPhone : '55' + cleanPhone;
+      return `https://wa.me/${fullPhone}?text=${encodeURIComponent(WA_MESSAGE)}`;
+    }
+
+    async function loadCats() {
+      try {
+        const res = await fetch('./data/cats.json', { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+
+        catsData = (data.cats || []).map(c => ({
+          ...c,
+          name: c.fullName || c.name,
+          status: (c.status || 'doando').toLowerCase()
+        }));
+
+        groupPhoto = data.groupPhoto || null;
+        if (data.whatsapp) siteMeta.whatsapp = String(data.whatsapp).replace(/\D/g, '');
+        if (data.location) siteMeta.location = data.location;
+
+        // Hero + ninhada
+        const mamae = catsData.find(c => c.id === 'mamae');
+        const heroImg = document.getElementById('hero-img');
+        if (heroImg && mamae) {
+          heroImg.src = mamae.image;
+          heroImg.onerror = () => { heroImg.src = mamae.fallback; };
+        }
+        const ninhadaImg = document.getElementById('ninhada-img');
+        if (ninhadaImg && groupPhoto) {
+          ninhadaImg.src = groupPhoto.image;
+          ninhadaImg.alt = groupPhoto.alt || ninhadaImg.alt;
+        }
+
+        updateContactLinks();
+        updateFilterCounts();
+        const activeBtn = document.querySelector('.filter-btn.bg-charcoal');
+        renderCats(activeBtn ? activeBtn.dataset.filter : 'all');
+        lucide.createIcons();
+      } catch (err) {
+        console.error('Falha ao carregar data/cats.json:', err);
+        catsGrid.innerHTML = `
+          <div class="col-span-full text-center py-10 text-charcoal/70">
+            <p class="font-semibold">Não foi possível carregar os gatinhos.</p>
+            <p class="text-sm mt-1">Verifique se o arquivo <code class="bg-cream-100 px-1 rounded">data/cats.json</code> existe.</p>
+          </div>`;
+      }
+    }
+
+    function updateContactLinks() {
+      const url = getWhatsAppUrl(siteMeta.whatsapp);
+
+      // Atualiza todos os links de contato / WhatsApp
+      document.querySelectorAll('a[href*="wa.me"], a[href*="whatsapp"], #contato a').forEach(a => {
+        a.href = url;
+      });
+    }
+
+    function updateFilterCounts() {
+      const total = catsData.length;
+      const filhotes = catsData.filter(c => c.category === 'filhote').length;
+      const adultas = catsData.filter(c => c.category === 'adulta').length;
+      const machos = catsData.filter(c => c.genderKey === 'macho').length;
+      const femeas = catsData.filter(c => c.genderKey === 'femea').length;
+      const disponiveis = catsData.filter(c => c.status === 'doando').length;
+
+      const map = {
+        all: `Todos (${total})`,
+        filhote: `Filhotes (${filhotes})`,
+        adulta: `Mamãe (${adultas})`,
+        macho: `Machos (${machos})`,
+        femea: `Fêmeas (${femeas})`
+      };
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        const key = btn.dataset.filter;
+        if (map[key]) btn.textContent = map[key];
+      });
+    }
+
+    function renderCats(filter = 'all') {
+      if (!catsGrid) return;
+      catsGrid.innerHTML = '';
+
+      const filtered = catsData.filter(cat => {
+        if (filter === 'all') return true;
+        if (filter === 'filhote' || filter === 'adulta') return cat.category === filter;
+        if (filter === 'macho' || filter === 'femea') return cat.genderKey === filter;
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        catsGrid.innerHTML = `<div class="col-span-full text-center py-8 text-charcoal/60 text-sm">Nenhum gatinho neste filtro.</div>`;
+        return;
+      }
+
+      filtered.forEach(cat => {
+        const isDoado = cat.status === 'doado';
+        const card = document.createElement('div');
+        card.className = `bg-white rounded-2xl overflow-hidden border border-cream-200 hover:shadow-md transition-all flex flex-col ${isDoado ? 'card-doado' : ''}`;
+        card.dataset.id = cat.id;
+        card.dataset.status = cat.status;
+
+        const stampHtml = isDoado ? `<div class="stamp-doado" aria-hidden="true"></div>` : '';
+        const statusLabel = isDoado
+          ? `<span class="status-badge absolute top-3 right-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-red-600 text-white shadow">DOADO</span>`
+          : '';
+        const genderBadge = `
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg text-xs font-semibold bg-white/90 text-charcoal backdrop-blur-xs">
+            ${cat.gender} • ${cat.category === 'adulta' ? 'Adulta' : 'Filhote'}
+          </span>`;
+
+        const actionBtn = isDoado
+          ? `<span class="flex-1 py-2 px-3 rounded-xl bg-gray-100 text-gray-500 font-semibold text-xs text-center cursor-default">Já adotado</span>`
+          : `<a href="${getWhatsAppUrl(siteMeta.whatsapp)}" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 px-3 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-semibold text-xs text-center transition-colors">Contato</a>`;
+
+        card.innerHTML = `
+          <div class="relative aspect-[4/4.5] overflow-hidden bg-cream-100 cursor-pointer group" onclick="openCatModal('${cat.id}')">
+            <img
+              src="${cat.image}"
+              alt="${cat.name}"
+              onerror="this.onerror=null; this.src='${cat.fallback || ''}';"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            ${stampHtml}
+            ${genderBadge}
+            ${statusLabel}
+          </div>
+
+          <div class="p-4 flex-1 flex flex-col justify-between space-y-3">
+            <div>
+              <h3 class="font-bold text-base text-charcoal">${cat.name}</h3>
+              ${isDoado ? '<p class="text-xs text-red-600 font-semibold mt-0.5">Este gatinho já encontrou um lar ❤️</p>' : ''}
+            </div>
+
+            <div class="pt-1 flex gap-2">
+              <button
+                type="button"
+                onclick="openCatModal('${cat.id}')"
+                class="flex-1 py-2 px-3 rounded-xl bg-cream-100 hover:bg-cream-200 text-charcoal font-semibold text-xs transition-colors"
+              >
+                Ver foto
+              </button>
+              ${actionBtn}
+            </div>
+          </div>
+        `;
+        catsGrid.appendChild(card);
+      });
+
+      lucide.createIcons();
+    }
+
+    // Filtros
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('bg-charcoal', 'text-white');
+          b.classList.add('bg-white', 'text-charcoal', 'border', 'border-cream-200');
+        });
+        btn.classList.remove('bg-white', 'text-charcoal', 'border', 'border-cream-200');
+        btn.classList.add('bg-charcoal', 'text-white');
+        renderCats(btn.dataset.filter);
+      });
+    });
+
+    // Modal / Lightbox
+    const catModal = document.getElementById('cat-modal');
+    const closeModalBtn = document.getElementById('close-modal-btn');
+
+    function openCatModal(catId) {
+      const cat = catsData.find(c => c.id === catId);
+      if (!cat) return;
+
+      document.getElementById('modal-title').textContent = cat.name;
+      const imgEl = document.getElementById('modal-img');
+      imgEl.src = cat.image;
+      imgEl.onerror = () => { imgEl.src = cat.fallback || ''; };
+
+      const isDoado = cat.status === 'doado';
+      document.getElementById('modal-desc').textContent = isDoado
+        ? 'Este gatinho já foi adotado e encontrou um novo lar.'
+        : (cat.notes || '');
+
+      const adoptBtn = document.getElementById('modal-adopt-btn');
+      if (isDoado) {
+        adoptBtn.textContent = 'Já adotado';
+        adoptBtn.classList.remove('bg-terracotta-500', 'hover:bg-terracotta-600');
+        adoptBtn.classList.add('bg-gray-300', 'cursor-default');
+        adoptBtn.onclick = null;
+      } else {
+        adoptBtn.textContent = 'Contato';
+        adoptBtn.classList.add('bg-terracotta-500', 'hover:bg-terracotta-600');
+        adoptBtn.classList.remove('bg-gray-300', 'cursor-default');
+        adoptBtn.onclick = () => {
+          window.open(getWhatsAppUrl(siteMeta.whatsapp), '_blank');
+        };
+      }
+
+      catModal.classList.remove('hidden');
+      catModal.classList.add('flex');
+    }
+
+    function openLightbox(src, title) {
+      document.getElementById('modal-title').textContent = title;
+      const imgEl = document.getElementById('modal-img');
+      imgEl.src = src;
+      document.getElementById('modal-desc').textContent = '';
+
+      const adoptBtn = document.getElementById('modal-adopt-btn');
+      adoptBtn.textContent = 'Contato';
+      adoptBtn.classList.add('bg-terracotta-500', 'hover:bg-terracotta-600');
+      adoptBtn.classList.remove('bg-gray-300', 'cursor-default');
+      adoptBtn.onclick = () => {
+        window.open(getWhatsAppUrl(siteMeta.whatsapp), '_blank');
+      };
+
+      catModal.classList.remove('hidden');
+      catModal.classList.add('flex');
+    }
+
+    function closeCatModal() {
+      catModal.classList.add('hidden');
+      catModal.classList.remove('flex');
+    }
+
+    closeModalBtn.addEventListener('click', closeCatModal);
+    catModal.addEventListener('click', e => {
+      if (e.target === catModal) closeCatModal();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && !catModal.classList.contains('hidden')) closeCatModal();
+    });
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Inicialização
+    loadCats();
+    lucide.createIcons();
+  </script>
+</body>
+</html>
